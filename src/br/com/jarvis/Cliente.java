@@ -31,7 +31,7 @@ public class Cliente {
         }
     }
 
-    private String ip;
-    private int porta;
+    private final String ip;
+    private final int porta;
 }
 
