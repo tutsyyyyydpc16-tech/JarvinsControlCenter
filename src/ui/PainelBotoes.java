@@ -26,6 +26,9 @@ public class PainelBotoes extends JPanel {
         btnAtualizar.addActionListener(e -> atualizarStatus());
         btnVibrar.addActionListener(e -> vibrar());
         btnNotificar.addActionListener(e -> notificar());
+
+        Timer timer = new Timer(2000, e -> atualizarStatus());
+        timer.start();
     }
 
     private void atualizarStatus() {

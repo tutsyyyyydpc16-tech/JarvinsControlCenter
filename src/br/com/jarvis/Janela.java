@@ -1,6 +1,8 @@
 package br.com.jarvis;
 
 import ui.PainelBotoes;
+import ui.PainelDashboard;
+import ui.PainelLateral;
 import ui.PainelStatus;
 
 import javax.swing.*;
@@ -17,11 +19,11 @@ public class Janela extends JFrame {
 
         setLayout(new BorderLayout());
 
-        PainelStatus painelStatus = new PainelStatus();
-        PainelBotoes painelBotoes = new PainelBotoes(painelStatus);
+        PainelLateral lateral = new PainelLateral();
+        PainelDashboard dashboard = new PainelDashboard();
 
-        add(painelStatus, BorderLayout.CENTER);
-        add(painelBotoes, BorderLayout.SOUTH);
+        add(lateral, BorderLayout.WEST);
+        add(dashboard, BorderLayout.CENTER);
 
         setVisible(true);
     }
