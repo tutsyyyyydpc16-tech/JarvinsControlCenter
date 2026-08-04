@@ -10,6 +10,21 @@ public class StatusCelular {
         return android;
     }
 
+    public String getBateria() {
+        return bateria;
+    }
+
+    public String getArmazenamento() {
+        return armazenamento;
+    }
+
+    public String getArquitetura() {
+        return arquitetura;
+    }
+
     private String modelo;
     private String android;
+    private String bateria;
+    private String armazenamento;
+    private String arquitetura;
 }
