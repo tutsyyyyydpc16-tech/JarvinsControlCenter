@@ -5,16 +5,27 @@ import java.awt.*;
 
 public class PainelLateral extends JPanel {
 
-    public PainelLateral() {
+    public PainelLateral(CardLayout cardLayout, JPanel painelCentral) {
 
-        setLayout(new GridLayout(6 ,1));
+        setLayout(new GridLayout(10,1,5,5));
 
-        add(new JButton("Dashboard"));
-        add(new JButton("Arquivos"));
-        add(new JButton("Câmera"));
-        add(new JButton("Clipboard"));
-        add(new JButton("Config"));
-        add(new JButton("Sair"));
+        JButton btndash = new JButton("Dashboard");
+        JButton btnArq = new JButton("Arquivos");
+        JButton btnCam = new JButton("Câmera");
+        JButton btnClip = new JButton("Clipboard");
+        JButton btnConfig = new JButton("Config");
+
+        add(btndash);
+        add(btnArq);
+        add(btnCam);
+        add(btnClip);
+        add(btnConfig);
+
+        btndash.addActionListener(e -> cardLayout.show(painelCentral, "dashboard"));
+        btnArq.addActionListener(e -> cardLayout.show(painelCentral, "arquivos"));
+        btnCam.addActionListener(e -> JOptionPane.showMessageDialog(this, "Em breve"));
+        btnClip.addActionListener(e -> JOptionPane.showMessageDialog(this, "Em breve"));
+        btnConfig.addActionListener(e -> JOptionPane.showMessageDialog(this, "Em breve"));
 
     }
 }
