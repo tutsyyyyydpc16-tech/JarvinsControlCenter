@@ -1,6 +1,8 @@
-package br.com.jarvis;
+package ui;
 
+import cliente.Cliente;
 import com.google.gson.Gson;
+import model.StatusCelular;
 
 import javax.swing.*;
 import java.awt.*;

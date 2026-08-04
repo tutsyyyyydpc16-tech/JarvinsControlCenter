@@ -1,4 +1,4 @@
-package br.com.jarvis;
+package model;
 
 public class StatusCelular {
 

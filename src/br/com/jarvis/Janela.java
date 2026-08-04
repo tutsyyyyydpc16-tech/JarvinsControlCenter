@@ -1,5 +1,8 @@
 package br.com.jarvis;
 
+import ui.PainelBotoes;
+import ui.PainelStatus;
+
 import javax.swing.*;
 import java.awt.*;
 

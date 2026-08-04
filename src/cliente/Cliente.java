@@ -1,4 +1,4 @@
-package br.com.jarvis;
+package cliente;
 
 import java.io.*;
 import java.net.Socket;

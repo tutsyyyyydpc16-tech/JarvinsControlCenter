@@ -1,4 +1,6 @@
-package br.com.jarvis;
+package ui;
+
+import model.StatusCelular;
 
 import javax.swing.*;
 import java.awt.*;
